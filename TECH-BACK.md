@@ -32,6 +32,7 @@ back/
 │   │   │
 │   │   ├── 📁 resources/
 │   │   │   ├── 📄 application.properties                      # Configuration de l’application
+|   |   |   ├── 📄 swagger-capuches-opale.yml                  # Documentation des endpoints de L'API
 │   │
 │   ├── 📁 test/                                                # Tests unitaires et d’intégration
 │   │   └── 📁 java/
@@ -42,5 +43,4 @@ back/
 │
 ├── 📄 pom.xml                                                  # Fichier de configuration Maven
 ├── 📄 README.md                                                # Documentation du projet backend
-├── 📄 swagger-capuches-opale.yml                               # Documentation des endpoints de L'API
 ```
