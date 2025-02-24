@@ -83,3 +83,15 @@
 └── 📄 yarn.lock / package-lock.json
 ```
 
+
+## Dictonnaire 
+
+Aventurier = Adventurer
+- id
+- nom = name 
+- spécialité = archetype
+- expérience = experience
+- taux journalié = daily_rate 
+
+
+
