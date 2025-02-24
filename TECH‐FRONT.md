@@ -103,7 +103,7 @@ Requête = request
 - prime = bonus
 - date d'échéance = due date 
 - commanditaire = bounty
-````
+
 | Français         | Anglais     |
 |-----------------|------------|
 | Aventurier      | Adventurer |
@@ -118,5 +118,5 @@ Requête = request
 | prime         | bonus      |
 | date d'échéance | due date   |
 | commanditaire | bounty     |
-```
+
 
