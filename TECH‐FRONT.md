@@ -5,7 +5,7 @@
 ## Dépendances
 
 - Fetch : Gestion des appels API
-- ShadCN : Librairie de web components
+- MaterielUi: Librairie de web components
 - ReactIcons : librairie d'icones
 - Tailwind : Gestion du style
 - React Query (TanStack) : Package qui fournit des crochets pour récupérer, mettre en cache et synchroniser des données asynchrones et distantes dans React
