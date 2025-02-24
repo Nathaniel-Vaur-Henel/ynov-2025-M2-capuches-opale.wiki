@@ -27,15 +27,10 @@
 │   │   │   ├── 📄 AdventurerCard.tsx
 │   │   │   ├── 📄 Button.tsx
 │   │   │   └── 📄 Input.tsx
-│   │   ├── 📂 layout
-│   │   │   ├── 📄 Navbar.tsx
-│   │   │   ├── 📄 Footer.tsx
-│   │   │   └── 📄 Sidebar.tsx
-│   │   └── 📂 pages
-│   │       ├── 📄 Home.tsx
-│   │       ├── 📄 Dashboard.tsx
-│   │       ├── 📄 Profile.tsx
-│   │       └── 📄 NotFound.tsx
+│   │   └── 📂 layout
+│   │       ├── 📄 Navbar.tsx
+│   │       ├── 📄 Footer.tsx
+│   │       └── 📄 Sidebar.tsx
 │   │
 │   ├── 📂 hooks
 │   │   ├── 📄 useAuth.ts
@@ -66,6 +61,12 @@
 │   │       ├── 📄 tailwind.css
 │   │       ├── 📄 globals.css
 │   │       └── 📄 typography.css
+│   │
+│   ├── 📂 pages
+│   │   ├── 📄 Home.tsx
+│   │   ├── 📄 Dashboard.tsx
+│   │   ├── 📄 Profile.tsx
+│   │   └── 📄 NotFound.tsx
 │   │
 │   ├── 📄 App.tsx
 │   ├── 📄 index.tsx
