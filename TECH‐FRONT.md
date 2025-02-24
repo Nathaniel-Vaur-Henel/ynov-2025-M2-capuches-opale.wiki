@@ -103,6 +103,20 @@ Requête = request
 - prime = bonus
 - date d'échéance = due date 
 - commanditaire = bounty
-
-
+````
+| Français         | Anglais     |
+|-----------------|------------|
+| Aventurier      | Adventurer |
+| id             | id         |
+| nom           | name       |
+| spécialité     | archetype  |
+| expérience     | experience |
+| taux journalier | daily_rate |
+| Requête        | request    |
+| titre         | title      |
+| commentaire    | comment    |
+| prime         | bonus      |
+| date d'échéance | due date   |
+| commanditaire | bounty     |
+```
 
