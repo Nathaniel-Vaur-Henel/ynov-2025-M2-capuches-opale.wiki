@@ -102,8 +102,8 @@
 | Requête        | request    |
 | titre         | title      |
 | commentaire    | comment    |
-| prime         | bonus      |
+| prime         | bounty      |
 | date d'échéance | due date   |
-| commanditaire | bounty     |
+| commanditaire | backer     |
 
 
