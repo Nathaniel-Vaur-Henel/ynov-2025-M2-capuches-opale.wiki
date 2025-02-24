@@ -13,7 +13,7 @@
 ## Architecture
 
 ```md
-📦 mon-projet-react
+📦 capuche-opale-frontend
 ├── 📂 public
 │   ├── 📄 index.html
 │   ├── 📄 manifest.json
