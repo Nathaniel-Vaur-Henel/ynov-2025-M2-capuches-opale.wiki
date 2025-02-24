@@ -90,19 +90,6 @@
 
 ## Dictonnaire 
 
-Aventurier = Adventurer
-- id
-- nom = name 
-- spécialité = archetype
-- expérience = experience
-- taux journalié = daily_rate 
-
-Requête = request 
-- titre = title
-- commentaire = comment 
-- prime = bonus
-- date d'échéance = due date 
-- commanditaire = bounty
 
 | Français         | Anglais     |
 |-----------------|------------|
