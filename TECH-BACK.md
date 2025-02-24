@@ -1,5 +1,7 @@
 # Wiki Backend
 
+**Framework :** SpringBoot 3.4
+
 ## Architecture
 ```md 
 back/
