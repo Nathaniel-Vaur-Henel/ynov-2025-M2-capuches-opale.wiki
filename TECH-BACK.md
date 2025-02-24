@@ -1,7 +1,7 @@
 # Wiki Backend
 
 ```md 
-my-springboot-app/
+back/
 │
 ├── 📁 src/
 │   ├── 📁 main/
