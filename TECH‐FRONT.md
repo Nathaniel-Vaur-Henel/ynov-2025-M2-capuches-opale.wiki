@@ -93,12 +93,12 @@
 
 | Français         | Anglais     |
 |-----------------|------------|
-| Aventurier      | Adventurer |
+| aventurier      | adventurer |
 | id             | id         |
 | nom           | name       |
 | spécialité     | archetype  |
 | expérience     | experience |
-| taux journalier | daily_rate |
+| taux journalier | daily rate |
 | Requête        | request    |
 | titre         | title      |
 | commentaire    | comment    |
