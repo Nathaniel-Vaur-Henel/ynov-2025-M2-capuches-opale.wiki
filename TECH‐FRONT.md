@@ -12,6 +12,7 @@
 
 ## Architecture
 
+```md
 📦 mon-projet-react
 ├── 📂 public
 │   ├── 📄 index.html
@@ -79,5 +80,5 @@
 ├── 📄 vite.config.ts
 ├── 📄 README.md
 └── 📄 yarn.lock / package-lock.json
-
+```
 
