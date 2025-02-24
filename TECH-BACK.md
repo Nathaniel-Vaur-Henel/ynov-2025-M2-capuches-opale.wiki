@@ -2,6 +2,12 @@
 
 **Framework :** SpringBoot 3.4
 
+## Documentation API et génération OpenAPI
+
+Afin de concevoir une documentation sur l'API, nous utilisons OpenAPI. Cela permet de rédiger et de proposer aux consommateurs de l'API un contrat d'interface qui liste les endpoints disponibles, les requêtes et les réponses attendues, etc... 
+
+Le CI permet également de générer du code pour simplifier et accélérer l'implémentation des différents endpoints. Cela concerne la configuration autour des endpoints ou l'implémentation des DTOs par exemple.
+
 ## Architecture
 ```md 
 back/
