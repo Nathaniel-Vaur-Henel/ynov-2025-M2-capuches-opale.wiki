@@ -105,5 +105,11 @@
 | prime         | bounty      |
 | date d'échéance | due date   |
 | commanditaire | backer     |
+| en attente de validation | pending |
+| abandonner | abandoned |
+| validée | validated |
+| refusée | refused |
+| échec | failure |
+| réussite | success |
 
 
