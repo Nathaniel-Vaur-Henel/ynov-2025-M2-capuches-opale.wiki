@@ -1,20 +1,20 @@
-| Français         | Anglais     |
-|-----------------|------------|
-| aventurier      | adventurer |
-| id             | id         |
-| nom           | name       |
-| spécialité     | archetype  |
-| expérience     | experience |
-| taux journalier | daily rate |
-| Requête        | request    |
-| titre         | title      |
-| commentaire    | comment    |
-| prime         | bounty      |
-| date d'échéance | due date   |
-| commanditaire | backer     |
-| en attente de validation | pending |
-| abandonner | abandoned |
-| validée | validated |
-| refusée | refused |
-| échec | failure |
-| réussite | success |
+| Français                 | Anglais     |
+|--------------------------|------------|
+| abandonner              | abandoned  |
+| aventurier              | adventurer |
+| commanditaire          | backer     |
+| commentaire            | comment    |
+| date d'échéance         | due date   |
+| en attente de validation | pending    |
+| échec                  | failure    |
+| expérience             | experience |
+| id                     | id         |
+| nom                    | name       |
+| prime                  | bounty     |
+| refusée                | refused    |
+| requête                | request    |
+| réussite               | success    |
+| spécialité             | archetype  |
+| taux journalier        | daily rate |
+| titre                  | title      |
+| validée                | validated  |
