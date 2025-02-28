@@ -1,1 +1,2 @@
 - Avatar des aventuriers
+- Warning sur le champ "initial daily rate" dans le front --> s'il est supérieur à un palier (100 ou 1000 ?) 
