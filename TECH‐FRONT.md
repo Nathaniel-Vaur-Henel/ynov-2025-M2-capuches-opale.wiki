@@ -8,7 +8,7 @@
 - Material UI: Librairie de web components
 - ReactIcons : librairie d'icones
 - Tailwind : Gestion du style
-- React Query (TanStack) : Package qui fournit des crochets pour récupérer, mettre en cache et synchroniser des données asynchrones et distantes dans React
+- React Query (TanStack) : Package qui fournit des hooks pour récupérer, mettre en cache et synchroniser des données asynchrones et distantes dans React
 - Zod + React HookForm : Validation données côté client
 
 ## Architecture
