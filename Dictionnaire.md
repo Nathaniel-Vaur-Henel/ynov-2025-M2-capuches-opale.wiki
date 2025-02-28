@@ -18,3 +18,4 @@
 | taux journalier        | daily rate |
 | titre                  | title      |
 | validée                | validated  |
+| Estimation de durée    | estimate duration |
