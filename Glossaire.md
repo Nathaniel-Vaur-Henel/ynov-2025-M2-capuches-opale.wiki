@@ -10,4 +10,4 @@
 
 - Requête : demande d'un Client
 - Quête : requête validée
-- mission : ?
+- Mission : quête en cours
