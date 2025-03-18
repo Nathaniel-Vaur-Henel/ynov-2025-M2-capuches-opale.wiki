@@ -11,7 +11,7 @@ Afin de concevoir une documentation sur l'API, nous utilisons OpenAPI. Cela perm
 Le CI permet également de générer du code pour simplifier et accélérer l'implémentation des différents endpoints. Cela concerne la configuration autour des endpoints ou l'implémentation des DTOs par exemple.
 
 #### Request
-- **Titre** : min 10 | max 30
+- *Titre* : min 10 | max 30
 - **Description** : min 100
 - **Bounty** : > 0
 - **Status** : required
