@@ -1,7 +1,7 @@
 | Français                 | Anglais     |
 |--------------------------|------------|
 | abandonner               | abandoned  |
-| archetype                | classe     |
+| archetype                | spécialité |
 | aventurier               | adventurer |
 | commanditaire            | backer     |
 | commentaire              | comment    |
