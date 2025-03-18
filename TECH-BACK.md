@@ -11,28 +11,28 @@ Afin de concevoir une documentation sur l'API, nous utilisons OpenAPI. Cela perm
 Le CI permet également de générer du code pour simplifier et accélérer l'implémentation des différents endpoints. Cela concerne la configuration autour des endpoints ou l'implémentation des DTOs par exemple.
 
 #### Request
-\- *Titre* : min 10 | max 30
-\- *Description* : min 100
-\- *Bounty* : > 0
-\- *Status* : required
-\- *Due date* : > aujourd'hui + temps de mission
-\- *Temps de mission* : > 0 (en jours)
+'''- *Titre* : min 10 | max 30
+- *Description* : min 100
+- *Bounty* : > 0
+- *Status* : required
+- *Due date* : > aujourd'hui + temps de mission
+- *Temps de mission* : > 0 (en jours)'''
 
 #### Adventurer
-\- *Name* : min 5 | max 100
-\- *Archetype* : required
-\- *Experience* : > 1
-\- *InitialDailyRate* : > 1 (warning si la valeur est trop haute)
+- *Name* : min 5 | max 100
+- *Archetype* : required
+- *Experience* : > 1
+- *InitialDailyRate* : > 1 (warning si la valeur est trop haute)
 
 #### Implémentation de la logique métier
-\- Ajouter les contraintes des données dans le contrat d'interface (OpenAPI).
-\- Renommer `AdventurerDTO` en `AdventurerResponseDTO`.
+- Ajouter les contraintes des données dans le contrat d'interface (OpenAPI).
+- Renommer `AdventurerDTO` en `AdventurerResponseDTO`.
 
 #### Gestion de la persistance
-\- Vérifier la cohérence avec les champs en base.
+- Vérifier la cohérence avec les champs en base.
 
 #### Tests et Documentation
-\- Documenter l’API (schémas, exemples de requêtes/réponses) pour faciliter l’intégration côté front.
+- Documenter l’API (schémas, exemples de requêtes/réponses) pour faciliter l’intégration côté front.
 
 ## Architecture
 ```md 
