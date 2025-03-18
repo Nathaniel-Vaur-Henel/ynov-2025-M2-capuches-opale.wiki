@@ -18,20 +18,20 @@ Le CI permet également de générer du code pour simplifier et accélérer l'im
 - *Due date* : > aujourd'hui + temps de mission
 - *Temps de mission* : > 0 (en jours)
 
-#### Adventurer
+### Adventurer
 - *Name* : min 5 | max 100
 - *Archetype* : required
 - *Experience* : > 1
 - *InitialDailyRate* : > 1 (warning si la valeur est trop haute)
 
-#### Implémentation de la logique métier
+### Implémentation de la logique métier
 - Ajouter les contraintes des données dans le contrat d'interface (OpenAPI).
 - Renommer `AdventurerDTO` en `AdventurerResponseDTO`.
 
-#### Gestion de la persistance
+### Gestion de la persistance
 - Vérifier la cohérence avec les champs en base.
 
-#### Tests et Documentation
+### Tests et Documentation
 - Documenter l’API (schémas, exemples de requêtes/réponses) pour faciliter l’intégration côté front.
 
 ## Architecture
