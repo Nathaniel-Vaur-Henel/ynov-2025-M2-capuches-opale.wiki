@@ -13,16 +13,16 @@
 
 
 
-#Retour Client 
-##Page d'accueil :
+# Retour Client 
+## Page d'accueil :
 
 - Mettre la musique sur toute les pages
 - Il faut mettre le media player dans la navbar (à droite du logo)
 
 
-##Aventurier :
+## Aventurier :
 
-###Affichage
+### Affichage
 - Card de taille différente en fonction du nom
 - La vue avec les card peut être bien quand il y a pas beaucoup d'aventurier mais quand il y en a plusieurs, un tableau serai mieux.
 - Avoir la possibilité de switch entre la vue en card et en tableau.
