@@ -26,16 +26,6 @@ Le CI permet également de générer du code pour simplifier et accélérer l'im
 - *Experience* : > 1
 - *InitialDailyRate* : > 1 (warning si la valeur est trop haute)
 
-#### Implémentation de la logique métier
-- Ajouter les contraintes des données dans le contrat d'interface (OpenAPI).
-- Renommer `AdventurerDTO` en `AdventurerResponseDTO`.
-
-#### Gestion de la persistance
-- Vérifier la cohérence avec les champs en base.
-
-#### Tests et Documentation
-- Documenter l’API (schémas, exemples de requêtes/réponses) pour faciliter l’intégration côté front.
-
 ## Architecture
 ```md 
 back/
