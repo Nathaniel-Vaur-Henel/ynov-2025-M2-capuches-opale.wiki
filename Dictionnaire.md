@@ -1,21 +1,22 @@
 | Français                 | Anglais     |
 |--------------------------|------------|
-| abandonner              | abandoned  |
-| aventurier              | adventurer |
-| commanditaire          | backer     |
-| commentaire            | comment    |
-| date d'échéance         | due date   |
+| abandonner               | abandoned  |
+| archetype                | classe     |
+| aventurier               | adventurer |
+| commanditaire            | backer     |
+| commentaire              | comment    |
+| date d'échéance          | due date   |
 | en attente de validation | pending    |
-| échec                  | failure    |
-| expérience             | experience |
-| id                     | id         |
-| nom                    | name       |
-| prime                  | bounty     |
-| refusée                | refused    |
-| requête                | request    |
-| réussite               | success    |
-| spécialité             | archetype  |
-| taux journalier        | daily rate |
-| titre                  | title      |
-| validée                | validated  |
-| Estimation de durée    | estimated duration |
+| échec                    | failure    |
+| expérience               | experience |
+| id                       | id         |
+| nom                      | name       |
+| prime                    | bounty     |
+| refusée                  | refused    |
+| requête                  | request    |
+| réussite                 | success    |
+| spécialité               | archetype  |
+| taux journalier          | daily rate |
+| titre                    | title      |
+| validée                  | validated  |
+| Estimation de durée      | estimated duration |
