@@ -16,7 +16,7 @@ Le CI permet également de générer du code pour simplifier et accélérer l'im
 - *Bounty* : > 0
 - *Status* : required
 - *Due date* : > aujourd'hui + temps de mission
-- *Temps de mission* : > 0 (en jours)'''
+- *Temps de mission* : > 0 (en jours)
 
 #### Adventurer
 - *Name* : min 5 | max 100
